@@ -1,0 +1,294 @@
+body{
+background-color: rgb(203, 120, 120);
+    color: black;
+    padding:20px 60px;
+    text-align: auto;
+    margin: 0;
+    padding: 0;
+}
+    header {
+  
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 50px;
+}
+
+main {
+background-color: ;
+  padding: 20px;
+}
+#image{
+    width: 10%;
+    height: 10%;
+    padding: 30px  30px;
+}
+
+.footer {
+  background-color: rgb(81, 8, 8);
+  color: rgb(247, 243, 243);
+  padding: 0  400px;
+  font-size: 2rem;
+  
+}
+
+.nav{
+    padding: 1px;
+    border: 3px  ;
+    display: flex;
+background-color: #fff;
+position: relative;
+
+}
+ul{
+    list-style-type: none;
+    text-align: right;
+    padding-bottom: 50px;
+    margin: 0;
+    
+}
+    li{
+        display: inline-block;
+        margin: 0   3rem;
+
+    }
+    li a{
+        text-align: right;
+        text-decoration: none;
+        display: inline-block;
+line-height: 5rem;
+color: rgb(161, 8, 161);
+font-size: 2rem;
+        
+
+    }
+    .mum{
+        font-weight: bold;
+        font-style: italic;
+        font-display: initial;
+        color: rgb(117, 161, 161) ;
+        padding-top: 21px;
+        padding-left: 6px;
+    }
+a:hover{
+    text-decoration: underline;
+    color: rgb(3, 10, 10);
+}
+.section{
+    column-count: 2;
+    column-gap: 500px;
+    padding: 120px 120px;
+    border: 0.5rem solid rgb(38, 4, 47);
+    border-radius: 60px;
+    color: rgb(241, 194, 6);
+}
+#image{
+    text-align: left;
+}
+    .about{
+        padding: 4opx   20px;
+    
+        border-radius: 40px;
+
+    }
+    .about-container{
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        gap: 40px;
+        border-radius: 40px;
+        justify-content: space-around;
+    }
+    .about-text{
+        flex: 1;
+        font-weight: bolder;
+        text-align: center;
+        padding: 80px   80px;
+        font-size: 2rem;
+    }
+    .about-image img{
+        width: 100%;
+        border-radius: 50px;
+        height: 100%;
+    }
+    .button{
+        
+        border: 1px  solid  rgb(203, 174, 100);
+        width: 50%;
+        font-family: 'Times New Roman', Times, serif;
+        border-radius: 40px;
+        height: 140px;
+
+    }
+    .button:hover{
+        background-color: rgb(227, 14, 227);
+    }
+    .badr{
+        font-size: 20px;
+        color: #120101;
+
+       
+    }
+    .nade{
+        padding-left: 30px;
+    
+    color: rgb(66, 25, 66);
+        font-size: 3rem;
+        border-radius:20px ;
+    justify-content: space-around;
+    height: 140px;
+    }
+.nade:hover{
+    background-color: rgb(0, 0, 9);
+}
+.bob{
+    font-size: 2rem;
+    width: 80%;
+    height: 130px;
+
+}
+.genes{
+    width: 80%;
+    border-radius: 40px;
+    
+    height: 100px;
+    font-size: 2rem;
+}
+.genes:hover{
+    background-color: rgb(125, 92, 125);
+}.oppo{
+    padding: 15px;
+
+}
+.maya{
+    display: flex;
+    gap:20px ;
+}
+.big-button{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 50%;
+    margin-left: 200px;
+    border: none;
+    border-radius: 100px;
+    font-size: 18px;
+    height: 100px;
+
+}
+.small-button{
+    background-color: rgb(243, 234, 234);
+    color: rgb(238, 130, 238);
+    padding: 5px  10px;
+    border-radius: 4px;
+}
+.lists-wrapper{
+  display: flex;  
+  gap: 5%;
+  padding: 10%;
+  font-size: 2rem;
+  color: rgb(63, 32, 63);
+  justify-content: flex-start;
+}
+.jobs{
+padding-left: 30%;
+}
+.qualifications{
+    padding-left: 30%;
+}
+form{
+    width: 80%;
+    margin: 40px  auto;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid rgb(63, 18, 18);
+
+    
+}
+.label{
+        display: block !important  ;
+        font-weight: bold !important ;
+        margin-top: 12px !important ;
+        margin-bottom: 6px !important ;
+    width: 60% !important ;
+    color: rgb(70, 6, 6);
+    
+    }
+    form input,
+    form select,
+    form textarea{
+        width: 60%;
+        padding: 10px;
+        border: 1px solid;
+        border-radius: 6px;
+        font-size: 15px;
+        justify-content: center;
+        margin-left: 60px;
+        color: rgb(60, 14, 93);
+    }
+    .submit{
+        display: inline-block;
+        text-align: center;
+        width: 40px;
+        margin-left: 30px;
+        border-radius:30px ;
+        font-size: 1rem;
+        color: rgb(91, 66, 4);
+        border: none;
+    }
+    .submit:hover{
+        background-color: rgb(186, 85, 211);
+    }
+
+fieldset{
+    width: 50%;
+    margin: 40px  auto;
+    height: 120px;
+    
+}
+textarea{
+    font-size:2rem ;
+}
+.submit{
+    width: 100px;
+    height: 50px;
+    text-align: center;
+}
+.apply{
+    text-align: center;
+    font-size: larger;
+    
+    
+}
+.testimonials{
+display: block;
+    gap: 30px;
+    
+    justify-content: space-around;
+}
+.card{
+    display: block;
+    align-items: center;
+    gap: 15px;
+padding: 40px 200px; 
+        border-radius: 10px;
+    width: 300px;
+    justify-content: center;
+}
+.card p{
+    font-size: 2rem;
+    color: rgb(86, 5, 86);
+}
+.love{
+    font-style: italic;
+    font-weight: bold;
+    text-align: left;
+    justify-content: left;
+    padding-right: 500px;
+    color: rgb(139, 0, 139);
+    font-size: 2rem;
+}
+.love:hover{
+    color: rgb(242, 74, 7);
+}

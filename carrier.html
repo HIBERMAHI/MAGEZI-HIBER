@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <header>
+      <h1>CAREER OPPORTUNITIES</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="carrier.html">OPPORTUNITIES</a></li>
+          <li><a href="profile.html">PROFILE</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="lists-wrapper">
+        <div lists-box>
+          <h2 class="jobs">Careers</h2>
+          <ul>
+            <li>Senior phone repair technician</li>
+            <li>Junior technichian</li>
+            <li>Receptionist</li>
+            <li>store manager</li>
+            <li>Accountant</li>
+          </ul>
+        </div>
+        <div class="lists-box">
+          <h3 class="qualifications">QUALIFICATIONS</h3>
+          <ul>
+            <li>skills in phone repair</li>
+            <li>1 year experience</li>
+            <li>time manager</li>
+            <li>Dynamic</li>
+            <li>Excellent communication skills</li>
+            <li>leadership skills</li>
+          </ul>
+        </div>
+      </section>
+      <h3 class="apply">APPLY NOW</h3>
+      <form>
+        <label class="label" for="fullname">Full Name:</label>
+        <input
+          type="text"
+          id="fullname"
+          name="fullname"
+          placeholder="fullname"
+          required
+        />
+        <label class="label" for="email">Email:</label>
+        <input
+          type="text"
+          id="email"
+          name="email"
+          placeholder="hibermahi@gmail.com"
+          required
+        />
+        <label class="label" for="experience">Years of experience:</label>
+        <input id="experience" type="number" required />
+        <br /><br />
+        <label class="label" for="address">Address:</label>
+        <select>
+          <option value="kampala">Kampala</option>
+          <option value="jinja">Jinja</option>
+          <option value="mukono">Mukono</option>
+          <option value="gulu">Gulu</option>
+          <option value="soroti">Soroti</option>
+          <option value="other">Other</option>
+        </select>
+
+        <label class="label" for="phone">Phone:</label>
+        <input type="tel" id="phone" placeholder="256(7777777777)" required />
+        <br /><br />
+        <label class="label" for="position">POSITION:</label>
+        <input
+          type="text"
+          id="position"
+          placeholder="career opportunity"
+          required
+        />
+        <label class="label" for="salary">Expected salary: (UGX):</label>
+        <input id="salary" type="number" placeholder="600-1.5M" />
+        <br /><br />
+        <label class="label" for="document">CV:</label>
+        <input id="document" type="file" />
+        <br /><br />
+        <label class="label" class="label" for="photo">PHOTO:</label>
+        <input id="photo" type="file" accept="image/*" required />
+        <button class="submit">SUBMIT FORM</button>
+      </form>
+    </main>
+    <footer>
+      <fieldset>
+        <legend>Type your message</legend>
+        <label for="message">Additonal info about you</label>
+        <textarea
+          name="message"
+          id="message"
+          col="20"
+          row="20"
+          placeholder="Your message please"
+        ></textarea>
+      </fieldset>
+    </footer>
+  </body>
+</html>
